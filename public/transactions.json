@@ -1,0 +1,7 @@
+[
+  { "date": "2025-11-01", "description": "Compra no e-commerce", "amount": -250.00 },
+  { "date": "2025-11-03", "description": "Venda Marketplace", "amount": 12000.00 },
+  { "date": "2025-11-05", "description": "Assinatura mensal", "amount": -89.90 },
+  { "date": "2025-11-07", "description": "Pix recebido", "amount": 7200.00 },
+  { "date": "2025-11-08", "description": "Saque em caixa eletrônico", "amount": -500.00 }
+]

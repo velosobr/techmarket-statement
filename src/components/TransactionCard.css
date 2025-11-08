@@ -1,0 +1,48 @@
+.transaction-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 10px 14px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease;
+}
+
+.transaction-card:hover {
+  transform: scale(1.02);
+}
+
+.tx-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.tx-date {
+  font-size: 0.8rem;
+  color: #999;
+  margin-bottom: 3px;
+}
+
+.tx-desc {
+  font-weight: 500;
+  color: #333;
+}
+
+.tx-amount {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.credit .tx-amount {
+  color: #2ecc71;
+}
+
+.debit .tx-amount {
+  color: #e74c3c;
+}
+
+.highlight {
+  border: 2px solid gold;
+  background-color: #fffbea;
+}
